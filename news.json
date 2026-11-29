@@ -1,5 +1,12 @@
 {
-  "updated_utc": "2026-11-29T00:03:33.103412+00:00",
+  "updated_utc": "2026-11-29T07:06:52.751478+00:00",
   "source": "forexfactory",
-  "events": []
+  "events": [
+    {
+      "time": "2026-12-01T08:15:00+00:00",
+      "title": "RBA Gov Bullock Speaks",
+      "impact": "High",
+      "currency": "AUD"
+    }
+  ]
 }
