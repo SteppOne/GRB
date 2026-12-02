@@ -1,12 +1,24 @@
 {
-  "updated_utc": "2026-12-01T23:38:02.779108+00:00",
+  "updated_utc": "2026-12-02T18:32:08.923848+00:00",
   "source": "forexfactory",
   "events": [
     {
-      "time": "2026-12-02T00:30:00+00:00",
-      "title": "GDP q/q",
+      "time": "2026-12-04T13:30:00+00:00",
+      "title": "Average Hourly Earnings m/m",
       "impact": "High",
-      "currency": "AUD"
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-04T13:30:00+00:00",
+      "title": "Non-Farm Employment Change",
+      "impact": "High",
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-04T13:30:00+00:00",
+      "title": "Unemployment Rate",
+      "impact": "High",
+      "currency": "USD"
     }
   ]
 }
