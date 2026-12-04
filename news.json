@@ -1,24 +1,5 @@
 {
-  "updated_utc": "2026-12-04T10:10:21.957076+00:00",
+  "updated_utc": "2026-12-04T19:08:55.952944+00:00",
   "source": "forexfactory",
-  "events": [
-    {
-      "time": "2026-12-04T13:30:00+00:00",
-      "title": "Average Hourly Earnings m/m",
-      "impact": "High",
-      "currency": "USD"
-    },
-    {
-      "time": "2026-12-04T13:30:00+00:00",
-      "title": "Non-Farm Employment Change",
-      "impact": "High",
-      "currency": "USD"
-    },
-    {
-      "time": "2026-12-04T13:30:00+00:00",
-      "title": "Unemployment Rate",
-      "impact": "High",
-      "currency": "USD"
-    }
-  ]
+  "events": []
 }
