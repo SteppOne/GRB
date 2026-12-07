@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T23:08:55.353878+00:00",
+  "updated_utc": "2026-12-07T04:18:04.753042+00:00",
   "source": "forexfactory",
   "events": [
     {
@@ -25,6 +25,30 @@
       "title": "RBA Press Conference",
       "impact": "High",
       "currency": "AUD"
+    },
+    {
+      "time": "2026-12-09T19:00:00+00:00",
+      "title": "Federal Funds Rate",
+      "impact": "High",
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-09T19:00:00+00:00",
+      "title": "FOMC Economic Projections",
+      "impact": "High",
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-09T19:00:00+00:00",
+      "title": "FOMC Statement",
+      "impact": "High",
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-09T19:30:00+00:00",
+      "title": "FOMC Press Conference",
+      "impact": "High",
+      "currency": "USD"
     }
   ]
 }
