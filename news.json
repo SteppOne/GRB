@@ -1,13 +1,7 @@
 {
-  "updated_utc": "2026-12-07T04:18:04.753042+00:00",
+  "updated_utc": "2026-12-07T15:37:06.024221+00:00",
   "source": "forexfactory",
   "events": [
-    {
-      "time": "2026-12-07T13:30:00+00:00",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
-      "impact": "High",
-      "currency": "EUR"
-    },
     {
       "time": "2026-12-08T03:30:00+00:00",
       "title": "Cash Rate",
