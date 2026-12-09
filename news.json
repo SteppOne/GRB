@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T15:59:05.584747+00:00",
+  "updated_utc": "2026-12-09T01:44:56.307112+00:00",
   "source": "forexfactory",
   "events": [
     {
@@ -49,6 +49,12 @@
       "title": "CPI y/y",
       "impact": "High",
       "currency": "USD"
+    },
+    {
+      "time": "2026-12-11T07:00:00+00:00",
+      "title": "GDP m/m",
+      "impact": "High",
+      "currency": "GBP"
     }
   ]
 }
