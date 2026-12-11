@@ -1,12 +1,5 @@
 {
-  "updated_utc": "2026-12-10T20:17:26.577813+00:00",
+  "updated_utc": "2026-12-11T10:20:21.755227+00:00",
   "source": "forexfactory",
-  "events": [
-    {
-      "time": "2026-12-11T07:00:00+00:00",
-      "title": "GDP m/m",
-      "impact": "High",
-      "currency": "GBP"
-    }
-  ]
+  "events": []
 }
