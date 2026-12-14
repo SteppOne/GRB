@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T23:10:56.233182+00:00",
+  "updated_utc": "2026-12-14T10:47:01.947311+00:00",
   "source": "forexfactory",
   "events": [
     {
@@ -17,6 +17,24 @@
     {
       "time": "2026-12-15T13:30:00+00:00",
       "title": "PPI m/m",
+      "impact": "High",
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-16T07:00:00+00:00",
+      "title": "CPI y/y",
+      "impact": "High",
+      "currency": "GBP"
+    },
+    {
+      "time": "2026-12-16T13:30:00+00:00",
+      "title": "Core Retail Sales m/m",
+      "impact": "High",
+      "currency": "USD"
+    },
+    {
+      "time": "2026-12-16T13:30:00+00:00",
+      "title": "Retail Sales m/m",
       "impact": "High",
       "currency": "USD"
     }
