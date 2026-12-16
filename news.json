@@ -1,19 +1,7 @@
 {
-  "updated_utc": "2026-12-15T07:59:58.290547+00:00",
+  "updated_utc": "2026-12-16T03:36:30.163011+00:00",
   "source": "forexfactory",
   "events": [
-    {
-      "time": "2026-12-15T13:30:00+00:00",
-      "title": "Core PPI m/m",
-      "impact": "High",
-      "currency": "USD"
-    },
-    {
-      "time": "2026-12-15T13:30:00+00:00",
-      "title": "PPI m/m",
-      "impact": "High",
-      "currency": "USD"
-    },
     {
       "time": "2026-12-16T07:00:00+00:00",
       "title": "CPI y/y",
